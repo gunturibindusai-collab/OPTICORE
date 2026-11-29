@@ -160,3 +160,16 @@ for ax in axes:
 
 plt.tight_layout()
 plt.show()
+
+
+# EDA Conclusions:
+# The dataset contains only defect-free training images, making anomaly
+# detection using PatchCore a suitable approach. Different defects require
+# different analysis techniques: shape analysis for bent nuts, color analysis
+# for discoloration, edge and texture analysis for scratches, and structural
+# analysis for flipped nuts. RGB information must be preserved, while grayscale
+# images can be used for classical image processing. Lighting, contrast and
+# image resolution may affect detection accuracy, so preprocessing techniques
+# must be evaluated carefully. Ground truth masks serve as reference annotations
+# for evaluating defect localization using IoU, Dice score and pixel-level
+# metrics, and must not be used for PatchCore training or threshold tuning.

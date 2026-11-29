@@ -28,3 +28,4 @@ def bilateral_filter(
         sigma_color,
         sigma_space
     )
+
