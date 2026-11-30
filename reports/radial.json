@@ -1,0 +1,78 @@
+{
+  "test_images": 115,
+  "thresholds": {
+    "review": 3.5700154542922973,
+    "reject": 3.945822982788086,
+    "pixel": 2.122488260269165
+  },
+  "image_auroc": 0.6656891495601173,
+  "pixel_auroc": 0.6799007964418915,
+  "pixel_average_precision": 0.2893049270558296,
+  "mean_defect_iou": 0.09473100909217597,
+  "mean_defect_dice": 0.12743212147932914,
+  "decisions": {
+    "good": {
+      "PASS": 13,
+      "REVIEW": 6,
+      "REJECT": 3
+    },
+    "defect": {
+      "PASS": 43,
+      "REVIEW": 7,
+      "REJECT": 43
+    }
+  },
+  "decisions_by_defect": {
+    "bent": {
+      "REJECT": 9,
+      "PASS": 15,
+      "REVIEW": 1
+    },
+    "color": {
+      "PASS": 7,
+      "REVIEW": 3,
+      "REJECT": 12
+    },
+    "flip": {
+      "REJECT": 21,
+      "REVIEW": 2
+    },
+    "good": {
+      "PASS": 13,
+      "REJECT": 3,
+      "REVIEW": 6
+    },
+    "scratch": {
+      "PASS": 21,
+      "REJECT": 1,
+      "REVIEW": 1
+    }
+  },
+  "defect_flagged_recall": 0.5376344086021505,
+  "normal_false_reject_rate": 0.13636363636363635,
+  "review_rate": 0.11304347826086956,
+  "latency_ms": {
+    "p50": 12.626860999944256,
+    "p95": 19.372832300007296
+  },
+  "frame_size": 192,
+  "device": "CPU (x86_64)",
+  "versions": {
+    "numpy": "2.3.5",
+    "opencv-python-headless": "5.1.0.95",
+    "scikit-learn": "1.8.0",
+    "torch": "2.15.0+cpu",
+    "torchvision": "0.29.2+cpu"
+  },
+  "robustness_image_auroc": {
+    "brightness_75_percent": 0.664711632453568,
+    "blur_sigma_4": 0.6925708699902248,
+    "rotation_15_degrees": 0.6500488758553274
+  },
+  "method": "radial",
+  "seed": 42,
+  "manifest_sha256": "4a88e996ffcfd2ab9d20edd2c1d1edb727c838175f3ccc71bea1a8326b6d7243",
+  "artifact_bytes": 2059,
+  "fit_images": 176,
+  "calibration_images": 44
+}
